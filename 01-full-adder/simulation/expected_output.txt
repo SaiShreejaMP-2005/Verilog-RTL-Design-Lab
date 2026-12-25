@@ -1,0 +1,10 @@
+4-bit Ripple Carry Adder — representative expected values
+A     B     Cin | Cout Sum
+0000  0000  0   | 0    0000
+0011  0101  0   | 0    1000
+1111  0001  0   | 1    0000
+1111  1111  1   | 1    1111
+
+The exhaustive testbench covers 512 combinations (16 x 16 x 2).
+Expected check summary: Errors = 0, RESULT = PASS.
+Run the testbench to obtain your actual simulator transcript and waveform.
