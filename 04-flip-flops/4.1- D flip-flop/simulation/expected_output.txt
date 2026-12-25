@@ -1,0 +1,5 @@
+D Flip-Flop expected behavior
+At each rising edge of clk, Q takes the value of D.
+D=0 -> Q=0
+D=1 -> Q=1
+The adjacent waveform screenshot is the supplied simulation evidence.
