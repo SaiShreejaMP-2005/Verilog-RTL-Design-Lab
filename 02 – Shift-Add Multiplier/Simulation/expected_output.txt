@@ -1,0 +1,9 @@
+4-bit Shift-Add Multiplier — representative expected values
+A   B   | Product
+3   2   | 6
+5   4   | 20
+9   7   | 63
+15  15  | 225
+
+The exhaustive testbench covers all 256 input combinations.
+Expected check summary: Errors = 0, RESULT = PASS.
