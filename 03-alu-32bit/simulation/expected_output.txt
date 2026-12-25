@@ -1,0 +1,14 @@
+32-bit ALU sample: A=20 (0x14), B=5 (0x05)
+SEL | Operation | Expected result (hex)
+000 | AND       | 00000004
+001 | OR        | 00000015
+010 | NAND      | ffffffeb
+011 | NOR       | ffffffea
+100 | ADD       | 00000019
+101 | SUBTRACT  | 0000000f
+110 | MULTIPLY  | 00000064
+111 | DIVIDE    | 00000004
+
+Note: these values correspond to bitwise complement of 32-bit results.
+The supplied alu_original.v includes an if(clk) condition; when clk is low,
+y holds its prior value. The behavior should be discussed with the lab instructor.
