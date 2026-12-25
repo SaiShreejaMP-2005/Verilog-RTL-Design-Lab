@@ -1,0 +1,7 @@
+SR Flip-Flop expected behavior (as implemented in sr_flipflop.v)
+rst=1 -> Q=0
+sr=00 -> Hold
+sr=01 -> Reset
+sr=10 -> Set
+sr=11 -> Invalid/unknown
+The adjacent waveform screenshot is the supplied simulation evidence.
