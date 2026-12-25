@@ -1,0 +1,9 @@
+4-bit binary counter after reset:
+0000, 0001, 0010, 0011, 0100, 0101, 0110, 0111,
+1000, 1001, 1010, 1011, 1100, 1101, 1110, 1111, 0000 ...
+
+MOD-10 counter after reset:
+0000, 0001, 0010, 0011, 0100, 0101, 0110, 0111,
+1000, 1001, 0000, 0001 ...
+
+Confirm the terminal count against the value used in your lab.
