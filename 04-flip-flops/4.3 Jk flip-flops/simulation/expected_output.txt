@@ -1,0 +1,7 @@
+JK Flip-Flop expected behavior (as implemented in jk_flipflop.v)
+rst=1 -> Q=0
+jk=00 -> Hold
+jk=01 -> Reset
+jk=10 -> Set
+jk=11 -> Toggle
+The adjacent waveform screenshot is the supplied simulation evidence.
