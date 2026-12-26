@@ -1,4 +1,4 @@
-// against your original page before relying on it.
+
 module alu (a, b, sel, y);
     input [31:0] a, b;
     input [2:0] sel;
